@@ -20,6 +20,7 @@
   <ItemGroup>
     <Compile Include="Devices\St7789.cs" />
     <Compile Include="Devices\St7796U.cs" />
+    <Compile Include="Devices\YPP8xx.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
